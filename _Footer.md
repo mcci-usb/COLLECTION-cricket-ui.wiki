@@ -1,1 +1,0 @@
-![Cricket](file:///F:/3141-3201-2101-dev/cricket_document/test.wiki/assets/CricketUI.PNG)
