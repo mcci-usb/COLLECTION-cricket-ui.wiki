@@ -4,7 +4,7 @@ launching CricketUI User Interface or executable file via command line
 * Feature: [Cricket-WindowsOS](Cricket-WindowsOS)
 * Feature: [Cricket-LinuxOS](Cricket-LinuxOS)
 * feature: [Cricket-MacOS](Cricket-MacOS)
-* feature: [Cricket-RaspberyyPIOS](Cricket-RaspberryPIOS)
+* feature: [Cricket-RaspberyPiOS](Cricket-RaspberryPIOS)
 
 ### Development Builds
 Run the below command for Cricket UI
