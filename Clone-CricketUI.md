@@ -7,4 +7,6 @@ git clone --recursive https://github.com/mcci-usb/COLLECTION-cricket-ui.git --br
 ```
 For an example - Cloning for the release tag 'v1.0.0', replace the <tag_name> with v1.0.0 
 
+For current Cricket UI release tag 'v2.2.0', replace the <tag_name> with v2.2.0
+
 Then change directories to the top level of the cloned repository.
