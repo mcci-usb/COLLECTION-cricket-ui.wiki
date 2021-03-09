@@ -1,1 +1,1 @@
-![image](file:///F:/3141-3201-2101-dev/cricket_document/test.wiki/assets/CricketUI.png)
+![image](https://github.com/mcci-usb/Cricket/blob/b29d1e973b93cca5573be317d546595d0e974086/assets/CricketUI.png)
