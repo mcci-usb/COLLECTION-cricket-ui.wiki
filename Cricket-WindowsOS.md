@@ -14,5 +14,6 @@ pip install wxpython==4.0.7.post2
 pip install pyserial
 pip install pyusb
 pip install libusb
+pip install libusb1
 pip install pyinstaller
 ```
