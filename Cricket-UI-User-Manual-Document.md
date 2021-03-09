@@ -1,1 +1,1 @@
-[User Guide Document](file:///F:/Version_2.2.0/REv-E/950001552e_(MCCI-Cricket-UI-User-Guide).pdf)
+[User Guide Document](F:/Version_2.2.0/REv-E/950001552e_(MCCI-Cricket-UI-User-Guide).pdf)
