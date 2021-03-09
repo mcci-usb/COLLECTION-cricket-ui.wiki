@@ -1,0 +1,10 @@
+<strong>From github.mcci.com</strong>
+
+Clone the release tag repository from MCCI's github server using the command:
+
+```shell
+git clone --recursive https://github.com/mcci-usb/COLLECTION-cricket-ui.git --branch <tag_name> --single-branch
+```
+For an example - Cloning for the release tag 'v1.0.0', replace the <tag_name> with v1.0.0 
+
+Then change directories to the top level of the cloned repository.
