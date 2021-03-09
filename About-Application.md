@@ -1,0 +1,2 @@
+This application is designed to create simple User Interface for USB Switch Model3141, Model3201 and Model2101 , to make the user's interaction as simple and efficient as possible.
+It is a cross platform GUI application developed by using WxPython.
