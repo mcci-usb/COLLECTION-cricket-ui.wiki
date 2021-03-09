@@ -1,7 +1,7 @@
 launching CricketUI User Interface or executable file via command line
 
 ### Installation Supported Packages for Cricket
-* Feature: [Cricket-WindowsOS](Cricket0-WindowsOS)
+* Feature: [Cricket-WindowsOS](Cricket-WindowsOS)
 * Feature: [Cricket-LinuxOS](Cricket-LinuxOS)
 * feature: [Cricket-MacOS](Cricket-MacOS)
 * feature: [Cricket-RaspberyPiOS](Cricket-RaspberryPIOS)
