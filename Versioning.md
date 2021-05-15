@@ -23,7 +23,7 @@ This shows the application name, version and the tag Stable. This is already don
 This shows the application name, version and the tag Stable. This is already done, in this release version updated Python Pep8 standard and release in Raspberry PI OS. However, after a stable release is made, increment `version` by one and `tag = "git"` to signify development of the next version.
 
 ```shell
-   Application Name= "CricketUI"
+   Application Name= "Cricket"
    tag = "V2.3.0"
 ```
 This shows the application name, version and the tag Stable. This is already done, in this release version added Model2301 Connection Exerciser. However, after a stable release is made, increment `version` by one and `tag = "git"` to signify development of the next version.
