@@ -29,7 +29,7 @@ This shows the application name, version and the tag Stable. This is already don
 This shows the application name, version and the tag Stable. This is already done, in this release version added Model2301 Connection Exerciser. However, after a stable release is made, increment `version` by one and `tag = "git"` to signify development of the next version.
 ## Use cases:
 
-clone from github using tagname please reffer the `git clone`command
+clone from github using tag_name please reffer the `git clone`command
 ```shell
    git clone --recursive https://github.com/mcci-usb/COLLECTION-cricket-ui.git --branch <tag_name> --single-branch
 ```
