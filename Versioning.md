@@ -37,4 +37,4 @@ These are cases that need to be checked for proper notifications
 * Old release (`v1.0.0 - Stable`) to new release (`v2.0.0 - Stable`).
     * This is why it in important to increment version by 1 immediately after release and tag it as `git`. Singularity still has this git tag and UI version, and so it will compare the release and the internal version - if the internal version is the same or higher, then that means there is a stable release that should supersede current Singularity release. 
 * CricketUI release (`v2.0.0 - git`) to stable release (`v2.2.0 - Stable`)
-* CricketUI releasing (`v2.3.0 - git`) to statble release(`v2.3.0 - Stable`)
+* CricketUI releasing (`v2.2.0 - git`) to statble release(`v2.3.0 - Stable`)
