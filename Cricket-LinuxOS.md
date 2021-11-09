@@ -9,7 +9,8 @@ Development environment
 * pyusb - 1.0.2
 * libusb - 1.0.22b9
 * libusb1 - 1.8
-* pyinstaller - 3.6  
+* matplotlib - 3.4.3
+* pyinstaller - 4.1  
 
 ```shell
 sudo apt-get update
@@ -20,6 +21,7 @@ sudo pip3 install pyserial
 sudo pip3 install pyusb
 sudo pip3 install libusb
 sudo pip3 install libusb1
+sudo pip3 install matplotlib
 sudo pip3 install pyinstaller
 ```
 
