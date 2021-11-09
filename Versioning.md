@@ -27,6 +27,21 @@ This shows the application name, version and the tag Stable. This is already don
    tag = "V2.3.0"
 ```
 This shows the application name, version and the tag Stable. This is already done, in this release version added Model2301 Connection Exerciser. However, after a stable release is made, increment `version` by one and `tag = "git"` to signify development of the next version.
+
+```shell
+   Application Name= "Cricket"
+   tag = "V2.4.0"
+```
+This shows the application name, version and the tag Stable. This is already done, in this release version Add new feature support for Three computer System and Two Computer System
+. However, after a stable release is made, increment `version` by one and `tag = "git"` to signify development of the next version.
+
+```shell
+   Application Name= "Cricket"
+   tag = "V2.5.0"
+```
+This shows the application name, version and the tag Stable. This is already done, in this release version Feature added-Plotting of VBUS VI, USB Tree View removed and merged to logwindow.
+. However, after a stable release is made, increment `version` by one and `tag = "git"` to signify development of the next version.
+
 ## Use cases:
 
 clone from github using tag_name please reffer the `git clone`command
@@ -38,3 +53,5 @@ These are cases that need to be checked for proper notifications
     * This is why it in important to increment version by 1 immediately after release and tag it as `git`. Singularity still has this git tag and UI version, and so it will compare the release and the internal version - if the internal version is the same or higher, then that means there is a stable release that should supersede current Singularity release. 
 * CricketUI release (`v2.0.0 - git`) to stable release (`v2.2.0 - Stable`)
 * CricketUI releasing (`v2.2.0 - git`) to statble release(`v2.3.0 - Stable`)
+* CricketUI releasing (`v2.3.0 - git`) to statble release(`v2.4.0 - Stable`)
+* CricketUI releasing (`v2.4.0 - git`) to statble release(`v2.5.0 - Stable`)
